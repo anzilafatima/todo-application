@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container">
+      <h1>My Daily Tasks</h1>
+      <p class="subtitle">Organize and track your daily tasks</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="task-form-section" aria-label="Add new task">
+      <form class="task-form" action="#" method="get">
+        <div class="form-group">
+          <label for="task-title">Task Title</label>
+          <input
+            type="text"
+            id="task-title"
+            name="task-title"
+            placeholder="e.g., Prepare MERN notes"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date" name="due-date" />
+        </div>
+
+        <div class="form-group">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Add Task</button>
+      </form>
+    </section>
+
+    <section class="filters-section" aria-label="Task filters">
+      <div class="filter-buttons" role="group" aria-label="Filter tasks">
+        <button type="button" class="filter-btn active">All</button>
+        <button type="button" class="filter-btn">Active</button>
+        <button type="button" class="filter-btn">Completed</button>
+      </div>
+    </section>
+
+    <section class="tasks-section" aria-label="Task list">
+      <ul class="task-list">
+        <li class="task-item">
+          <div class="task-main">
+            <input type="checkbox" id="task-1" />
+            <label for="task-1" class="task-title">Draft semantic HTML layout</label>
+          </div>
+          <div class="task-meta">
+            <span class="badge priority-high">High</span>
+            <time datetime="2026-12-27" class="due-date">Dec 27, 2026</time>
+            <div class="task-actions">
+              <button type="button" class="btn-secondary">Edit</button>
+              <button type="button" class="btn-danger">Delete</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="task-item completed">
+          <div class="task-main">
+            <input type="checkbox" id="task-2" checked />
+            <label for="task-2" class="task-title">Initialize local Git repository</label>
+          </div>
+          <div class="task-meta">
+            <span class="badge priority-medium">Medium</span>
+            <time datetime="2026-12-25" class="due-date">Dec 25, 2026</time>
+            <div class="task-actions">
+              <button type="button" class="btn-secondary">Edit</button>
+              <button type="button" class="btn-danger">Delete</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="task-item">
+          <div class="task-main">
+            <input type="checkbox" id="task-3" />
+            <label for="task-3" class="task-title">Style priority badges in CSS</label>
+          </div>
+          <div class="task-meta">
+            <span class="badge priority-medium">Medium</span>
+            <time datetime="2026-12-28" class="due-date">Dec 28, 2026</time>
+            <div class="task-actions">
+              <button type="button" class="btn-secondary">Edit</button>
+              <button type="button" class="btn-danger">Delete</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="task-item completed">
+          <div class="task-main">
+            <input type="checkbox" id="task-4" checked />
+            <label for="task-4" class="task-title">Write README documentation</label>
+          </div>
+          <div class="task-meta">
+            <span class="badge priority-low">Low</span>
+            <time datetime="2026-12-26" class="due-date">Dec 26, 2026</time>
+            <div class="task-actions">
+              <button type="button" class="btn-secondary">Edit</button>
+              <button type="button" class="btn-danger">Delete</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="task-item">
+          <div class="task-main">
+            <input type="checkbox" id="task-5" />
+            <label for="task-5" class="task-title">Capture desktop and mobile screenshots</label>
+          </div>
+          <div class="task-meta">
+            <span class="badge priority-high">High</span>
+            <time datetime="2026-12-30" class="due-date">Dec 30, 2026</time>
+            <div class="task-actions">
+              <button type="button" class="btn-secondary">Edit</button>
+              <button type="button" class="btn-danger">Delete</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container">
+      <p>My Daily Tasks — DigiSkills 3.0 MERN Exercise 1</p>
+    </div>
+  </footer>
+</body>
+</html>
